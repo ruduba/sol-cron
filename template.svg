@@ -1,7 +1,7 @@
 <svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
 
   <rect width="800" height="400" fill="#020617" />
-  <text id="last-update" x="10" y="20" fill="#64748b" font-family="monospace">last update: Nov 29, 2026 | 10:31 PM IST</text>
+  <text id="last-update" x="10" y="20" fill="#64748b" font-family="monospace">last update: Dec 01, 2026 | 03:03 AM IST</text>
 
 
   <line x1="0" y1="350" x2="800" y2="350" stroke="#1e293b" stroke-width="2" />
@@ -649,6 +649,9 @@
 </circle>
   <circle cx=" 410.51" cy=" 568.65" r="2" fill="#fbbf24">
  <title>Nov 29, 2026 | 10:31 PM IST: -65.6deg alt</title>
+</circle>
+  <circle cx=" 180.10" cy=" 508.24" r="2" fill="#fbbf24">
+ <title>Dec 01, 2026 | 03:03 AM IST: -47.5deg alt</title>
 </circle>
   </g>
 </svg>
